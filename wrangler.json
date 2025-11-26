@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "d1-template",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "2fbb8a33-b706-446b-b4b3-9574e7ea9178",
+      "database_name": "tradegate-proxy"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
